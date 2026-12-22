@@ -306,13 +306,13 @@ export default function ProductsPage() {
         </div>
       </section>
 
-      {/* ========== BUMITRACK (SELURUH SECTION MENGIKUTI UKURAN GAMBAR) ========== */}
+      {/* ========== BUMITRACK ========== */}
       <section id="bumitrack" className="relative bg-white border-t border-slate-200/60 overflow-hidden">
-        <div className="relative w-full flex flex-col lg:block">
+        <div className="relative w-full">
 
-          {/* KONTEN KIRI (Mengikuti Tinggi Gambar & Teratur dengan Scroll Vertikal yang Aman) */}
-          <div className="w-full lg:w-1/2 lg:absolute lg:inset-y-0 lg:left-0 bg-white overflow-y-auto z-10 px-6 sm:px-10 md:px-12 lg:px-8 xl:px-14 2xl:px-20 pt-10 sm:pt-12 lg:pt-14 pb-8 sm:pb-10 lg:pb-12">
-            <div className="min-h-full flex flex-col justify-center my-auto">
+          {/* KONTEN KIRI (Banner kanan sementara di-hide sambil menunggu desain baru) */}
+          <div className="max-w-5xl mx-auto px-6 sm:px-10 md:px-12 py-12 sm:py-16 lg:py-20">
+            <div className="flex flex-col justify-center">
               
               {/* Header Tag & Title */}
               <Reveal slide="up" delay={0}>
@@ -369,7 +369,7 @@ export default function ProductsPage() {
               </Reveal>
 
               {/* MODUL FITUR UTAMA DARI PDF */}
-              <div className="grid sm:grid-cols-2 gap-x-4 gap-y-2.5 xl:gap-x-6 xl:gap-y-3.5 max-w-3xl mb-4 sm:mb-5">
+              <div className="grid sm:grid-cols-2 gap-x-6 gap-y-4 xl:gap-x-8 xl:gap-y-5 mb-6 sm:mb-8">
                 {monitorModules.map((item, i) => {
                   const Icon = item.icon;
                   return (
@@ -409,7 +409,7 @@ export default function ProductsPage() {
             </div>
           </div>
 
-          {/* GAMBAR KANAN: Penentu Tunggal Tinggi Seluruh Section (Master Driver) */}
+          {/* GAMBAR KANAN: Sementara di-hide sambil dibuat desain baru untuk BumiTrack
           <div className="w-full lg:w-1/2 lg:ml-auto relative bg-[#061e16] overflow-hidden block">
             <Reveal
               slide="none"
@@ -428,6 +428,7 @@ export default function ProductsPage() {
               />
             </Reveal>
           </div>
+          */}
           
         </div>
       </section>
