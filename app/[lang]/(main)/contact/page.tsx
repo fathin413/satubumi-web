@@ -1,7 +1,7 @@
 "use client";
 
-import { useState } from "react";
-import { useParams } from "next/navigation";
+import { useEffect, useState } from "react";
+import { useParams, useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { Mail, MapPin, Phone, Send, CheckCircle2, Home, Sparkle, Leaf } from "lucide-react";
 import ScrollReveal from "../../../../components/ScrollReveal";
@@ -28,6 +28,7 @@ const LEAVES = [
 
 export default function ContactPage() {
   const params = useParams();
+  const searchParams = useSearchParams();
   const lang = (params?.lang as string) || "en";
   const dict = lang === "id" ? id : en;
   const t = dict.contact;
@@ -38,6 +39,23 @@ export default function ContactPage() {
     company: "",
     message: "",
   });
+
+  useEffect(() => {
+    const productParam = searchParams.get("product")?.toLowerCase();
+    if (productParam === "bumitrack") {
+      setFormData((prev) =>
+        prev.message
+          ? prev
+          : {
+              ...prev,
+              message:
+                lang === "id"
+                  ? "Halo tim Satubumi, saya ingin mengajukan akses untuk platform BumiTrack."
+                  : "Hello Satubumi team, I would like to request access to the BumiTrack platform.",
+            }
+      );
+    }
+  }, [searchParams, lang]);
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);

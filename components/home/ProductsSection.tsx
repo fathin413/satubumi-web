@@ -23,16 +23,16 @@ interface ProductsSectionProps {
 const products = {
   rapid: {
     title: {
-      id: "Rapid-FS Scoring",
-      en: "Rapid-FS Scoring",
+      id: "BumiScan",
+      en: "BumiScan",
     },
     subtitle: {
       id: "Climate Project Feasibility Intelligence",
       en: "Climate Project Feasibility Intelligence",
     },
     description: {
-      id: "Platform analisis cepat untuk mengevaluasi kelayakan proyek karbon berbasis data spasial, risiko, karbon, dan ekonomi.",
-      en: "A rapid intelligence platform to evaluate carbon project feasibility using spatial, risk, carbon, and economic analysis.",
+      id: "BumiScan membantu Anda menilai kelayakan wilayah, mengestimasi potensi karbon dan manfaat finansial, serta mengidentifikasi risiko pengembangan proyek secara cepat dan berbasis data.",
+      en: "BumiScan helps you assess site feasibility, estimate carbon potential and financial returns, and identify project development risks quickly with data-driven insights.",
     },
     variables: [
       { icon: ShieldCheck, title: "Feasibility Score", value: "85 / 100" },
@@ -40,22 +40,21 @@ const products = {
       { icon: LineChart, title: "Revenue Projection", value: "$90M" },
       { icon: Globe2, title: "Spatial Risk", value: "Low" },
     ],
-    // Rute diperbaiki ke /products
-    href: "/products",
+    href: "/products#bumiscan",
   },
 
   monitor: {
     title: {
-      id: "Satubumi Monitor",
-      en: "Satubumi Monitor",
+      id: "BumiTrack",
+      en: "BumiTrack",
     },
     subtitle: {
-      id: "Sustainability Impact Monitoring",
-      en: "Sustainability Impact Monitoring",
+      id: "Nature-Based Project Monitoring & Sustainability Reporting",
+      en: "Nature-Based Project Monitoring & Sustainability Reporting",
     },
     description: {
-      id: "Platform monitoring untuk melihat perkembangan dampak keberlanjutan melalui data lingkungan dan indikator ESG.",
-      en: "A monitoring platform to track sustainability impact through environmental data and ESG indicators.",
+      id: "BumiTrack membantu Anda memantau kelangsungan hidup tanaman, mengestimasi perkembangan serapan karbon, dan mendokumentasikan kinerja proyek secara transparan, terukur, dan tertelusur.",
+      en: "BumiTrack helps you monitor tree survival, estimate carbon sequestration progress, and document project performance transparently and traceably.",
     },
     variables: [
       { icon: Activity, title: "Impact Status", value: "Active" },
@@ -63,8 +62,7 @@ const products = {
       { icon: LineChart, title: "ESG Metrics", value: "120+" },
       { icon: Globe2, title: "Project Status", value: "Updated" },
     ],
-    // Rute diperbaiki ke /monitor
-    href: "/monitor",
+    href: "/products#bumitrack",
   },
 };
 
@@ -200,7 +198,7 @@ export default function ProductsSection({
                     : "text-slate-500 hover:text-emerald-700 hover:bg-slate-200/50"
                 }`}
               >
-                Rapid-FS
+                BumiScan
               </button>
               <button
                 onClick={() => setActive("monitor")}
@@ -210,7 +208,7 @@ export default function ProductsSection({
                     : "text-slate-500 hover:text-emerald-700 hover:bg-slate-200/50"
                 }`}
               >
-                Monitor
+                BumiTrack
               </button>
             </div>
 
