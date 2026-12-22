@@ -172,8 +172,8 @@ export default function ProductsPage() {
   return (
     <main className="bg-[#F1F6F4] min-h-screen pt-28 font-sans overflow-x-hidden">
       
-      {/* ========== RAPID-FS ========== */}
-      <section className="relative pt-8 pb-16 lg:pb-20">
+      {/* ========== BUMISCAN ========== */}
+      <section id="bumiscan" className="relative pt-8 pb-16 lg:pb-20">
         <div className="max-w-7xl mx-auto px-6 md:px-10 lg:px-12 xl:px-16">
           <Reveal slide="right">
             <p className="text-[11px] font-extrabold uppercase tracking-[0.22em] text-emerald-700 mb-4">
@@ -185,18 +185,25 @@ export default function ProductsPage() {
             
             {/* KONTEN TEKS KIRI */}
             <Reveal slide="right" delay={100} className="w-full">
-              <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight text-emerald-950 leading-[1.05] mb-6">
-                Rapid-FS
-              </h1>
+              <div className="mb-6">
+                <Image
+                  src="/bumiscan-logo.png"
+                  alt="BumiScan"
+                  width={600}
+                  height={190}
+                  className="h-14 sm:h-16 md:h-20 w-auto max-w-full object-contain object-left"
+                  priority
+                />
+              </div>
               <p className="text-xl md:text-2xl font-semibold text-emerald-900/80 mb-6 leading-snug">
                 {isId
-                  ? "Apakah tapak ini layak jadi proyek karbon — sebelum modal dan janji keluar."
-                  : "Is this site worth a carbon project — before capital and promises leave the room."}
+                  ? "Kenali potensi proyek karbon Anda sebelum berinvestasi."
+                  : "Know your carbon project potential before you invest."}
               </p>
               <p className="text-[16px] text-emerald-900/65 font-medium leading-relaxed mb-8">
                 {isId
-                  ? "Sebagian besar calon klien di tahap awal hanya punya dua hal: luas (hektare) dan koordinat atau poligon. Rapid-FS memakai itu untuk overlay spasial dan menghasilkan Indicative Carbon Project Feasibility Score (ICPFS). Bukan presisi laboratorium. Kecepatannya yang dijual: skor, estimasi karbon, biaya, pendapatan, dan risiko — dalam satu sesi."
-                  : "Most prospects at the start have two things: area in hectares, and a coordinate or polygon. Rapid-FS overlays spatial layers and returns an Indicative Carbon Project Feasibility Score (ICPFS). Not lab precision. Speed is the product: score, carbon, cost, revenue, and risk — in a single sitting."}
+                  ? "BumiScan membantu Anda menilai kelayakan wilayah, mengestimasi potensi karbon dan manfaat finansial, serta mengidentifikasi risiko pengembangan proyek secara cepat dan berbasis data."
+                  : "BumiScan helps you assess site feasibility, estimate carbon potential and financial returns, and identify project development risks quickly with data-driven insights."}
               </p>
               <ul className="space-y-3 text-[14px] font-semibold text-emerald-950 mb-10">
                 <li className="flex gap-3">
@@ -299,8 +306,8 @@ export default function ProductsPage() {
         </div>
       </section>
 
-      {/* ========== MONITOR (SELURUH SECTION MENGIKUTI UKURAN GAMBAR) ========== */}
-      <section id="monitor" className="relative bg-white border-t border-slate-200/60 overflow-hidden">
+      {/* ========== BUMITRACK (SELURUH SECTION MENGIKUTI UKURAN GAMBAR) ========== */}
+      <section id="bumitrack" className="relative bg-white border-t border-slate-200/60 overflow-hidden">
         <div className="relative w-full flex flex-col lg:block">
 
           {/* KONTEN KIRI (Mengikuti Tinggi Gambar & Teratur dengan Scroll Vertikal yang Aman) */}
@@ -313,22 +320,29 @@ export default function ProductsPage() {
                   <Activity className="w-3.5 h-3.5 text-emerald-600" />
                   {isId ? "Produk 02 • Digital Monitoring Platform" : "Product 02 • Digital Monitoring Platform"}
                 </div>
-                <h2 className="text-3xl sm:text-4xl xl:text-5xl font-extrabold tracking-tight text-emerald-950 leading-tight mb-2 sm:mb-3">
-                  Satubumi Monitor
-                </h2>
+                <div className="mb-3 sm:mb-4">
+                  <Image
+                    src="/bumitrack-logo.png"
+                    alt="BumiTrack"
+                    width={600}
+                    height={190}
+                    className="h-12 sm:h-14 xl:h-16 w-auto max-w-full object-contain object-left"
+                    priority
+                  />
+                </div>
               </Reveal>
               
               {/* Tagline & Nilai Utama */}
               <Reveal slide="up" delay={100}>
                 <p className="text-[14px] sm:text-[16px] xl:text-[17px] font-semibold text-emerald-900/85 leading-snug mb-1.5 sm:mb-2 max-w-2xl">
                   {isId
-                    ? "Mata digital proyek berbasis alam. Pantau perkembangan, integritas tapak, dan pencapaian target dari jauh tanpa harus terbang ke lokasi."
-                    : "The digital eye for nature-based projects. Monitor site integrity, progress, and target delivery from afar without flying to site."}
+                    ? "Track Actions. Measure Progress. Report with Confidence."
+                    : "Track Actions. Measure Progress. Report with Confidence."}
                 </p>
                 <p className="text-[12px] sm:text-[13px] text-emerald-900/65 font-medium leading-relaxed max-w-2xl mb-4 sm:mb-5">
                   {isId
-                    ? "Bukan sekadar peta biasa, melainkan ekosistem terpadu yang memadukan citra satelit resolusi tinggi, data lapangan terverifikasi, linimasa bukti foto, dan indikator dampak sosial-ekologis."
-                    : "Not just a static map, but an integrated ecosystem combining high-resolution satellite layers, verified field inputs, digital photo evidence, and socio-ecological impact indicators."}
+                    ? "Pastikan setiap tanaman yang ditanam dapat dipantau pertumbuhan dan keberhasilannya. BumiTrack membantu Anda memantau kelangsungan hidup tanaman, mengestimasi perkembangan serapan karbon, dan mendokumentasikan kinerja proyek secara transparan, terukur, dan tertelusur."
+                    : "Ensure every planted tree can be tracked for growth and survival. BumiTrack helps you monitor survival rates, estimate carbon sequestration progress, and document project performance transparently and traceably."}
                 </p>
               </Reveal>
 
@@ -404,7 +418,7 @@ export default function ProductsPage() {
             >
               <Image
                 src="/monitor.png"
-                alt="Satubumi Monitor Platform"
+                alt="BumiTrack Platform"
                 width={3243}
                 height={4053}
                 className="w-full h-auto block"
