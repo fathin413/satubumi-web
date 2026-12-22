@@ -517,7 +517,7 @@ export default function ProductsPage() {
           Authorization: `Bearer ${token}`,
         },
         body: JSON.stringify({
-          project_name: locationName || (isId ? "Proyek Rapid-FS" : "Rapid-FS Project"),
+          project_name: locationName || (isId ? "Proyek BumiScan" : "BumiScan Project"),
         }),
       });
 
@@ -530,7 +530,7 @@ export default function ProductsPage() {
             Authorization: `Bearer ${token}`,
           },
           body: JSON.stringify({
-            project_name: locationName || (isId ? "Proyek Rapid-FS" : "Rapid-FS Project"),
+            project_name: locationName || (isId ? "Proyek BumiScan" : "BumiScan Project"),
           }),
         });
 
@@ -666,8 +666,8 @@ export default function ProductsPage() {
           </h1>
           <p className="text-emerald-900/60 mb-10 font-medium leading-relaxed">
             {isId
-              ? "Sistem Rapid-FS membutuhkan autentikasi untuk memproses data spasial dan kalkulasi karbon secara akurat."
-              : "Rapid-FS requires authentication to process spatial data and carbon calculations accurately."}
+              ? "Sistem BumiScan membutuhkan autentikasi untuk memproses data spasial dan kalkulasi karbon secara akurat."
+              : "BumiScan requires authentication to process spatial data and carbon calculations accurately."}
           </p>
           <div className="flex flex-col gap-4">
             <Link
@@ -797,8 +797,8 @@ export default function ProductsPage() {
               </h3>
               <p className="text-[13px] font-medium text-emerald-900/60 leading-relaxed mb-6">
                 {isId
-                  ? "Hasil Rapid-FS telah diamankan ke database. Anda dapat langsung mengunduh laporan PDF atau melihatnya di dashboard."
-                  : "The Rapid-FS result has been secured to the database. You can download the PDF report immediately or view it on the dashboard."}
+                  ? "Hasil BumiScan telah diamankan ke database. Anda dapat langsung mengunduh laporan PDF atau melihatnya di dashboard."
+                  : "The BumiScan result has been secured to the database. You can download the PDF report immediately or view it on the dashboard."}
               </p>
 
               <div className="bg-emerald-50/50 border border-emerald-100/80 rounded-2xl p-4 mb-8 text-left">
@@ -844,7 +844,7 @@ export default function ProductsPage() {
         </div>
       )}
 
-      {/* POPUP SUKSES PERMINTAAN AKSES RAPID-FS KE ADMIN */}
+      {/* POPUP SUKSES PERMINTAAN AKSES BUMISCAN KE ADMIN */}
       {showRequestSuccess && (
         <div className="fixed inset-0 z-[120] bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4 animate-in fade-in duration-300">
           <div className="bg-white rounded-[2.5rem] shadow-2xl max-w-md w-full overflow-hidden flex flex-col relative animate-in zoom-in-[0.5] fade-in duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)]">
@@ -885,7 +885,7 @@ export default function ProductsPage() {
                     {isId ? "Nama Proyek" : "Project Name"}
                   </span>
                   <span className="font-extrabold text-emerald-950 truncate max-w-[170px]">
-                    {locationName || (isId ? "Proyek Rapid-FS" : "Rapid-FS Project")}
+                    {locationName || (isId ? "Proyek BumiScan" : "BumiScan Project")}
                   </span>
                 </div>
                 <div className="flex justify-between items-center text-xs">
@@ -977,7 +977,7 @@ export default function ProductsPage() {
             </span>
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight mb-4 text-transparent bg-clip-text bg-gradient-to-r from-emerald-500 to-cyan-500 py-2 leading-tight">
-            Rapid-FS Scoring
+            BumiScan Scoring
           </h1>
           <p className="text-lg text-emerald-900/60 font-medium leading-relaxed max-w-2xl mx-auto">
             {t.welcome}
